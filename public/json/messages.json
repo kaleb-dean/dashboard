@@ -1,0 +1,10 @@
+[
+    {"sender": "guest", "content": "Good morning, chat. Can we review the deployment plan today?"},
+    {"sender": "chat", "content": "Good morning. Yes, I’ve updated the plan based on your latest feedback."},
+    {"sender": "guest", "content": "Perfect. Please include a note about the API latency issue as well."},
+    {"sender": "chat", "content": "Noted. I’ll add a section summarizing the test results and mitigation steps."},
+    {"sender": "guest", "content": "Great, send me a draft by 2 PM so I can finalize it before client review."},
+    {"sender": "chat", "content": "Understood. You’ll have the draft in your inbox by early afternoon."},
+    {"sender": "guest", "content": "Thanks, chat. Appreciate the quick turnaround."},
+    {"sender": "chat", "content": "Anytime. Let me know if you need additional performance data."}
+]

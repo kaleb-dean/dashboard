@@ -1,0 +1,145 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+input[type='number'] {
+  -moz-appearance: textfield;
+  appearance: textfield;
+}
+
+input[type='number']::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+input[type='number']::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+header {
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* MOVE TO COMPONENT */
+article.messaging {
+  position: relative;
+  height: calc(100% - 32px);
+  border: solid rgba(12,12,12,0.1) 1px;
+  padding: 4px;
+  border-radius: 8px 8px 0 0;
+}
+.messaging input {
+  border-radius: 6px 0 0 6px;
+  width: calc(100% - 80px);
+}
+.messaging button {
+  width: 60px;
+  padding: 0 20x;
+  text-align: center;
+  margin-left: auto;
+  border-radius: 6px;
+}
+.messaging span {
+  display: inline;
+  position: absolute;
+  top: 100%;
+}
+.messages {
+  display: flex;
+  flex-direction: column;
+  height: 40vh;
+  overflow-y: scroll;
+}
+
+span.sender {
+  margin-top: 6px;
+  position: absolute;
+  left: 0px;
+  width: 100%;
+}
+
+.message {
+  background: rgba(12,12,12, 0.07);
+  padding: 4px 8px;
+  border-radius: 8px 8px 8px 0;
+  list-style-type: none;
+  margin: 4px;
+  width: fit-content;
+  min-width: 28px;
+  position: relative;
+  margin-top: 20px;
+  align-self:first baseline;
+  margin-bottom: 24px;
+  max-width: 300px;
+}
+.sent {
+  border-radius: 8px 8px 0 8px;
+  padding: 4px 8px;
+  border-radius: 8px 8px 0 8px;
+  list-style-type: none;
+  margin: 4px;
+  margin-bottom: 24px;
+  width: fit-content;
+  max-width: 300px;
+  color: white;
+  position: relative;
+  align-self: flex-end;
+}
+
+.message span {
+  position: absolute;
+  top: -55%;
+  left: 0px;
+}
+.sent span {
+  visibility: hidden;
+}
+
+.controls {
+  width: 80%;
+  display: flex;
+  border-radius: 8px;
+  justify-content: space-between;
+  padding: 0;
+  margin: 0;
+  gap: 0%;
+  /* border: solid 1px rgba(12, 12, 12, 0.1); */
+}
+@media  screen and (min-width: 765px) {
+  .controls {
+    gap: 64%;
+  }
+}
+.controls * {
+  width: fit-content;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  /* border: solid 1px rgba(12,12,12, 0.1); */
+  padding: 0 40px;
+}
+form.user {
+  display: flex;
+  width: fit-content;
+}
+input.user {
+  width: 120px;
+  height: 24px;
+  border-radius: 4px  0 0 4px;
+  text-align: center;
+  margin-left: 4px;
+}
+button.user {
+  border-radius: 0 4px 4px 0;
+  height: 24px;
+  width: 36px;
+  padding-top: 2px;
+  padding-left: 8px;
+}
+
+
+.main {
+  justify-content: space-between;
+}
